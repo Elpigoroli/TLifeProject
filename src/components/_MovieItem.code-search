@@ -1,0 +1,58 @@
+# Query: <MovieItem
+# Flags: CaseSensitive
+# ContextLines: 1
+
+9 results - 9 files
+
+src/components/CateMovie.js:
+  82          return(
+  83:             <MovieItem
+  84                {...props}
+
+src/components/CateNew.js:
+  83          return(
+  84:             <MovieItem
+                    {...props}
+  85                type = {1}
+
+src/components/CatePopular.js:
+  84              <View style = {{width:boxW,flex:1}}>
+  85:                  <MovieItem
+                            {...props}
+  86                        type = {3}
+
+src/components/HomeCategory.js:
+  100          return(
+  101:             <MovieItem
+                        {...props}
+  102                  type = {3}
+
+src/components/MyFavorite.js:
+  84          return(
+  85:             <MovieItem
+                    {...props}
+  86                type = {1}
+
+src/components/NewComingList.js:
+  88      return(
+  89:       <MovieItem
+                {...props}
+  90          type = {1}
+
+src/components/PopularList.js:
+  79      return(
+  80:       <MovieItem
+                {...props}    
+  81          type = {2}
+
+src/components/WatchHistory.js:
+  84          return(
+  85:             <MovieItem
+                    {...props}
+  86                type = {1}
+
+src/screens/movie/Search.js:
+  128              <View style = {{width:'100%',height:'auto'}}>
+  129:                  <MovieItem
+                            {...props}
+  130                      type = {3}
